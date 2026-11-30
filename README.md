@@ -7,7 +7,7 @@
 **Moonsu Jang · HyungSeok Kim · Youngwoon Cha**  
 Konkuk University
 
-**Code: Coming soon · Demo: Coming soon**
+**Code: Coming soon · [Demo Video](https://youtu.be/YUny5jnfVYg)**
 
 </div>
 
@@ -33,8 +33,12 @@ Feet support locomotion and object interaction in virtual reality (VR), yet foot
 
 *The research prototype combines foot-mounted tracking controllers, toe-local vibration actuators, and an Arduino-based controller.*
 
-## Code and Demo
+## Demo Video
 
-**Coming soon.** The Unity project, hardware setup instructions, and demo materials are being prepared for release.
+[![Watch the ToesHaptic demonstration video](https://img.youtube.com/vi/YUny5jnfVYg/hqdefault.jpg)](https://youtu.be/YUny5jnfVYg)
 
-This repository currently contains the project overview only.
+*Click the thumbnail to watch the ToesHaptic demonstration on YouTube.*
+
+## Code
+
+**Coming soon.** The Unity project and hardware setup instructions are being prepared for release.
