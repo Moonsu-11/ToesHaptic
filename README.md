@@ -99,7 +99,7 @@ Large assets use Git LFS; use the commands above to retrieve their actual conten
 | Scene file | Scene |
 | --- | --- |
 | `All_in_One_Scene.unity` | Combined scene |
-| `Feild.unity` | Field scene; filename spelling is retained from the project |
+| `Field.unity` | Field scene |
 | `Stone.unity` | Stone scene |
 | `Wave.unity` | Wave scene |
 
@@ -118,4 +118,5 @@ The included `BluetoothSenderManager` uses `ArduinoBluetoothAPI` for HC-05 commu
 | [Documentation/Images](Documentation/Images) | Project overview and hardware figures |
 
 Keep the original `.meta` files when moving or copying Unity assets. Do not remove `_Archive` solely based on its folder name; scene and script dependencies should be checked first.
+
 

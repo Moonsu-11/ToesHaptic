@@ -14,7 +14,7 @@ Assets/_Archive/DownloadAsset/AllSkyFree/Cartoon[[:space:]]Base[[:space:]]NightS
 Assets/_Archive/DownloadAsset/AllSkyFree/Cold[[:space:]]Night/Cold[[:space:]]Night[[:space:]]Equirect.png filter=lfs diff=lfs merge=lfs -text
 Assets/_Archive/DownloadAsset/AllSkyFree/Cold[[:space:]]Sunset/Cold[[:space:]]Sunset__Cam_1_Back-Z.png filter=lfs diff=lfs merge=lfs -text
 Assets/_Archive/DownloadAsset/AllSkyFree/Epic_BlueSunset/Epic_BlueSunset_Cam_1_Back-Z.png filter=lfs diff=lfs merge=lfs -text
-Assets/ToesHapticDEMO/Scenes/Feild.unity filter=lfs diff=lfs merge=lfs -text
+Assets/ToesHapticDEMO/Scenes/Field.unity filter=lfs diff=lfs merge=lfs -text
 Assets/_Archive/DownloadAsset/ADG_Textures/Plank[[:space:]]Textures/Planks5/textures/Planks5c.tif filter=lfs diff=lfs merge=lfs -text
 Assets/_Archive/DownloadAsset/AllSkyFree/Cold[[:space:]]Sunset/Cold[[:space:]]Sunset[[:space:]]Equirect.png filter=lfs diff=lfs merge=lfs -text
 Assets/_Archive/DownloadAsset/AllSkyFree/Cold[[:space:]]Sunset/Cold[[:space:]]Sunset__Cam_4_Up+Y.png filter=lfs diff=lfs merge=lfs -text
@@ -723,3 +723,4 @@ Assets/_Archive/SteamVR/OpenVRUnityXRPackage/Editor/com.valvesoftware.unity.open
 Assets/_Archive/SteamVR/InteractionSystem/Samples/Models/Materials/Furniture_Normal.png filter=lfs diff=lfs merge=lfs -text
 Assets/_Archive/SteamVR/InteractionSystem/Samples/Textures/TargetLO_target_AlbedoTransparency.png filter=lfs diff=lfs merge=lfs -text
 Assets/_Archive/SteamVR/InteractionSystem/Samples/Textures/TargetLO_target_Normal.png filter=lfs diff=lfs merge=lfs -text
+
