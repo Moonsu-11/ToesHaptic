@@ -1,0 +1,6 @@
+Timestamp,Condition,ToeId,PatternSequence
+2.583,C2_MaterialOnly,d,92|92|102|67|65|49|32|31
+2.583,C2_MaterialOnly,e,104|75|63|37|26|34|24|28
+2.602,C2_MaterialOnly,b,108|86|90|78|39|40|24|25
+2.602,C2_MaterialOnly,c,152|97|64|75|70|66|41|38
+2.602,C2_MaterialOnly,a,151|154|136|76|58|54|27|20

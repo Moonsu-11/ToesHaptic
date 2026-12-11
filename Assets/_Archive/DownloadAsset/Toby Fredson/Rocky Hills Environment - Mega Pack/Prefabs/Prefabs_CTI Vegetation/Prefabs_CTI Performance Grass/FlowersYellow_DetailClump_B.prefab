@@ -1,0 +1,125 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &3661619074508491262
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1522422821070232242}
+  - component: {fileID: 5549399825295725688}
+  m_Layer: 0
+  m_Name: FlowersYellow_DetailClump_B
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1522422821070232242
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3661619074508491262}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 6969404619932702575}
+  m_Father: {fileID: 0}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!205 &5549399825295725688
+LODGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3661619074508491262}
+  serializedVersion: 2
+  m_LocalReferencePoint: {x: 0.030486584, y: 0.315221, z: 0.14490223}
+  m_Size: 4.6412077
+  m_FadeMode: 2
+  m_AnimateCrossFading: 1
+  m_LastLODIsBillboard: 0
+  m_LODs:
+  - screenRelativeHeight: 0.2
+    fadeTransitionWidth: 0
+    renderers:
+    - renderer: {fileID: 8138954844662787072}
+  m_Enabled: 1
+--- !u!1001 &8418449061376795315
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 1522422821070232242}
+    m_Modifications:
+    - target: {fileID: 299267955160796851, guid: 11379940282789746afe110f7fc1ae41, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: aab3019fa06194d43b741e61e43f130d, type: 2}
+    - target: {fileID: 1471580049216615900, guid: 11379940282789746afe110f7fc1ae41, type: 3}
+      propertyPath: m_RootOrder
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1471580049216615900, guid: 11379940282789746afe110f7fc1ae41, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1471580049216615900, guid: 11379940282789746afe110f7fc1ae41, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1471580049216615900, guid: 11379940282789746afe110f7fc1ae41, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1471580049216615900, guid: 11379940282789746afe110f7fc1ae41, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1471580049216615900, guid: 11379940282789746afe110f7fc1ae41, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.0000018099951
+      objectReference: {fileID: 0}
+    - target: {fileID: 1471580049216615900, guid: 11379940282789746afe110f7fc1ae41, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1471580049216615900, guid: 11379940282789746afe110f7fc1ae41, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1471580049216615900, guid: 11379940282789746afe110f7fc1ae41, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1471580049216615900, guid: 11379940282789746afe110f7fc1ae41, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1471580049216615900, guid: 11379940282789746afe110f7fc1ae41, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2244986065346359142, guid: 11379940282789746afe110f7fc1ae41, type: 3}
+      propertyPath: m_Name
+      value: GrassSimpleClumpRHE_B_afsTREE_xlp_LD0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 11379940282789746afe110f7fc1ae41, type: 3}
+--- !u!4 &6969404619932702575 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1471580049216615900, guid: 11379940282789746afe110f7fc1ae41, type: 3}
+  m_PrefabInstance: {fileID: 8418449061376795315}
+  m_PrefabAsset: {fileID: 0}
+--- !u!23 &8138954844662787072 stripped
+MeshRenderer:
+  m_CorrespondingSourceObject: {fileID: 299267955160796851, guid: 11379940282789746afe110f7fc1ae41, type: 3}
+  m_PrefabInstance: {fileID: 8418449061376795315}
+  m_PrefabAsset: {fileID: 0}

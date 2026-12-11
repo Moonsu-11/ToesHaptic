@@ -1,0 +1,12 @@
+Timestamp,Condition,ToeId,PatternSequence
+7.922,C2_MaterialOnly,e,131|104|76|59|59|49|37|30
+7.942,C2_MaterialOnly,e,121|93|90|78|60|44|34|25
+7.942,C2_MaterialOnly,d,130|101|72|64|47|35|31|29
+7.961,C2_MaterialOnly,c,115|106|96|79|54|48|42|33
+13.583,C2_MaterialOnly,e,133|116|96|75|63|44|39|33
+13.604,C2_MaterialOnly,d,143|114|95|72|60|53|36|27
+13.621,C2_MaterialOnly,c,144|120|91|80|66|54|40|31
+13.642,C2_MaterialOnly,b,141|120|94|77|53|41|37|28
+13.663,C2_MaterialOnly,a,145|113|96|65|55|38|34|27
+13.684,C2_MaterialOnly,c,122|96|74|68|57|45|40|32
+13.684,C2_MaterialOnly,b,128|99|91|67|57|42|32|26

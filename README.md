@@ -13,7 +13,7 @@ Konkuk University
 
 ---
 
-![ToesHaptic study context: a virtual foot interacting with Stone, Grass, and Wave objects, followed by the toe-worn actuator apparatus.](assets/toeshaptic-overview.png)
+![ToesHaptic study context: a virtual foot interacting with Stone, Grass, and Wave objects, followed by the toe-worn actuator apparatus.](Documentation/Images/toeshaptic-overview.png)
 
 *ToesHaptic study context. From left to right: Stone, Grass, and Wave interactions in VR, followed by the toe-worn actuator apparatus.*
 
@@ -23,13 +23,13 @@ Feet support locomotion and object interaction in virtual reality (VR), yet foot
 
 ## System Overview
 
-![ToesHaptic system diagram: foot tracking feeds procedural command generation in Unity; queued motor sequences are dispatched over Bluetooth or serial communication for hardware rendering.](assets/system-pipeline.png)
+![ToesHaptic system diagram: foot tracking feeds procedural command generation in Unity; queued motor sequences are dispatched over Bluetooth or serial communication for hardware rendering.](Documentation/Images/system-pipeline.png)
 
 *System overview: tracked motion and virtual contact information are used to generate short motor-command sequences, which are dispatched to the toe-worn apparatus.*
 
 ## Hardware Prototype
 
-![ToesHaptic prototype showing the belt-mounted Arduino, foot-mounted controllers, and wired actuators on the footwear.](assets/hardware-prototype.png)
+![ToesHaptic prototype showing the belt-mounted Arduino, foot-mounted controllers, and wired actuators on the footwear.](Documentation/Images/hardware-prototype.png)
 
 *The research prototype combines foot-mounted tracking controllers, toe-local vibration actuators, and an Arduino-based controller.*
 
